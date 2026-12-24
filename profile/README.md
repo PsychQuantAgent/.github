@@ -14,6 +14,7 @@
 | 看各個 Claude 帳號還剩多少用量 | [cswap-connector](https://github.com/PsychQuantAgent/cswap-connector) |
 | 找回以前和 Claude Code 的對話 | [claude-code-ltm](https://github.com/PsychQuantAgent/claude-code-ltm) |
 | 在 Codex 使用 Claude Code 的技能 | [CC2Codex](https://github.com/PsychQuantAgent/CC2Codex) |
+| 開發、測試、發布 plugin、MCP server、CLI | [che-plugin-devtools](https://github.com/PsychQuantAgent/che-plugin-devtools) |
 | 改 Claude Code 的介面 | [cc-mods](https://github.com/PsychQuantAgent/cc-mods) |
 
 ## 新的東西放哪裡
